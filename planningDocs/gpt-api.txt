@@ -1,0 +1,67 @@
+api key: atl-kzKITE9kyGzyc8L0C2oj7feu6sWGUsFZeh9sl2fY
+base url: https://skax.ai-talentlab.com/
+api path: /openai/deployments/{deployment}/chat/completions 등 (Azure OpenAI 와 동일)
+api-version: 2024-12-01-preview
+허용 모델: 위 이름을 그대로 model 파라미터(또는 경로의 {deployment})에 사용하세요.
+    gpt-4.1
+    gpt-4.1-mini
+    gpt-4o
+    gpt-4o-mini
+    gpt-5
+    gpt-5-mini
+    gpt-5.4
+    text-embedding-3-large
+    text-embedding-3-small
+    text-embedding-ada-002
+예제 코드:
+
+1. Python — openai (AzureOpenAI)
+
+    from openai import AzureOpenAI
+
+    client = AzureOpenAI(
+        azure_endpoint="https://skax.ai-talentlab.com",
+        api_key="atl-...",            # 발급받은 키
+        api_version="2024-12-01-preview",
+    )
+
+    resp = client.chat.completions.create(
+        model="gpt-4.1",
+        messages=[{"role": "user", "content": "안녕"}],
+    )
+    print(resp.choices[0].message.content)
+
+2. Python — 스트리밍
+
+    from openai import AzureOpenAI
+
+    client = AzureOpenAI(
+        azure_endpoint="https://skax.ai-talentlab.com",
+        api_key="atl-...",
+        api_version="2024-12-01-preview",
+    )
+
+    stream = client.chat.completions.create(
+        model="gpt-4.1",
+        messages=[{"role": "user", "content": "1부터 5까지 천천히 세"}],
+        stream=True,
+    )
+    for chunk in stream:
+        if chunk.choices and chunk.choices[0].delta.content:
+            print(chunk.choices[0].delta.content, end="", flush=True)
+
+3. Python — Embeddings
+
+    from openai import AzureOpenAI
+
+    client = AzureOpenAI(
+        azure_endpoint="https://skax.ai-talentlab.com",
+        api_key="atl-...",
+        api_version="2024-12-01-preview",
+    )
+
+    r = client.embeddings.create(
+        model="text-embedding-3-large",
+        input=["hello world", "안녕하세요"],
+    )
+    print(len(r.data), len(r.data[0].embedding))

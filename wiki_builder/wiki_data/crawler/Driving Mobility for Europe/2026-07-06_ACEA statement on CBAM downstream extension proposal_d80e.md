@@ -1,0 +1,51 @@
+# ACEA statement on CBAM downstream extension proposal
+
+**출처**: Driving Mobility for Europe
+**일자**: 2026-07-06
+**URL**: https://www.acea.auto/press-release/acea-statement-on-cbam-downstream-extension-proposal
+
+---
+
+ACEA statement on CBAM downstream extension proposal
+6 July 2026
+
+Brussels, 6 July 2026 – The European Automobile Manufacturers’ Association (ACEA) takes note of the recent discussions surrounding a further extension of the CBAM scope to include additional downstream products. The direction of these discussions, in particular in the European Parliament and Council, raise several concerns when it comes to the proposed breadth of the extension and the timing of its implementation.
+
+It remains unclear to ACEA members why decisions have been made on the inclusion of certain products and on the exclusion of others. Whereas the methodology presented by the European Commission makes sense in theory, calculation details are missing, leading to confusion as to why certain automotive products were included and why some were not.
+
+The automotive sector, as an importer of substantial amounts of steel and aluminium products, will be significantly affected by the downstream extension of the CBAM. It is important that the voices of industries like automotive are heard.
+
+In particular ACEA urges that the following aspects are taken into account by the co-legislators:
+
+Passenger cars should remain excluded at this stage, given the significant administrative burden, costs and implementation challenges that would come with that.,
+Heavy-duty vehicles of CN codes 8701 and 8704 should be included*, given their different, more localised supply chain structure and their significantly greater use of steel compared to passenger cars.
+The functionality of the CBAM should be tested prior to extension. An expansion of the scope already in 2028, without a thorough post-2027 analysis of the functionality and impacts of the initial CBAM scope, carries substantial risks. Possible additional pressure on the already existing shortage of accredited verifiers also must be taken into account when looking at the implementation date of a further downstream extension. ACEA recommends the scope extension to be delayed until 2030.
+An adjusted de-minimis is needed in order to mitigate administrative impacts that a downstream extension will have on businesses such as automotive manufacturers. An additional de-minimis based on a one-tonne threshold, per supplier, per reporting period would bring a much-needed reporting simplification tool for large importers, while maintaining the environmental integrity of the existing threshold. This would also be in line with the Commission’s aim for burden reductions for companies.  
+There is a major concern that extension of the scope to include finished complex automotive parts will come with a significant cost burden. Many parts contain tens, if not hundreds, of individual components, sourced from a wide network of sub-suppliers. Fully mapping this supply chain and establishing accurate values at each stage will be complex and burden intensive. The inclusion of such parts should be limited.
+
+Looking now to the committee vote in the European Parliament, followed by subsequent plenary vote and trilogue with Council and Commission, ACEA strongly recommends the above points are taken into account when finalizing the legislative file. Only then can the CBAM truly deliver on its objectives within the wider automotive ecosystem.  
+
+ACEA takes note of the recent discussions surrounding a further extension of the CBAM scope to include additional downstream products. The direction of these discussions, in particular in the European Parliament and Council, raise several concerns when it comes to the proposed breadth of the extension and the timing of its implementation.
+ 
+Notes for editors
+*The exception to this request is CN code 8704 23. For more information a position paper on CBAM can be found here: https://www.acea.auto/publication/position-paper-cbam-downstream-extension-the-automotive-industrys-perspective/
+About ACEA
+The European Automobile Manufacturers’ Association (ACEA) represents the 17 major Europe-based car, van, truck and bus makers: BMW Group, DAF Trucks, Daimler Truck, Ferrari, Ford of Europe, Honda Motor Europe, Hyundai Motor Europe, Iveco Group, JLR, Mercedes-Benz, Nissan, Renault Group, Stellantis, Toyota Motor Europe, TRATON GROUP, Volkswagen Group, and Volvo Group.
+Visit www.acea.auto for more information about ACEA, and follow us on https://www.x.com/ACEA_auto or https://www.linkedin.com/company/ACEA/
+Contact:
+Camille Lamarque, Media Relations Manager, cl@acea.auto, +32 2 738 73 16
+About the EU automobile industry
+13.6 million Europeans work in the automotive sector
+8.1% of all manufacturing jobs in the EU
+€414.7 billion in tax revenue for European governments
+€93.9 billion trade surplus for the European Union
+Over 8% of EU GDP generated by the auto industry
+€84.6 billion in R&D spending annually, 34% of EU total
+CONTENT TYPE
+Press release
+TAGS/TOPICS
+GLOBAL & COMPETITIVEInternational trade
+VEHICLE TYPES
+All vehiclesPassenger carsCommercial vehicles
+
+ACEA statement on CBAM downstream extension proposal

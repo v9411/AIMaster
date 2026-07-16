@@ -1,0 +1,34 @@
+[Searching Query] : SK이노베이션 액침냉각
+
+==================================================
+Result #1 | Similarity Score: 1.2074 (Lower is better)
+Metadata:
+  - source: crawlService
+  - url: 
+  - original_file: DART-YQZAURLIA3QM6_single_extract_title_SK이노베이션_금전대여결정_2026.06.25.txt
+  - doc_id: crawl_3e2bc23eeaa6
+  - config_name: DART
+  - date: 2026-06-25
+  - title: SK이노베이션_금전대여결정_2026.06.25
+  - type: crawl_data
+
+[Document Content Preview (First 300 chars)]:
+# SK이노베이션_금전대여결정_2026.06.25  **출처**: DART **일자**: 2026-06-25  ---  SK이노베이션/금전대여결정/2026.06.25 
+==================================================
+
+==================================================
+Result #2 | Similarity Score: 1.2074 (Lower is better)
+Metadata:
+  - title: SKIET 3000억 증자 떠받친 ABL 1000억 시장 나와 [시그널] _ SIGNAL
+  - date: 2026-07-13
+  - source: crawlService
+  - type: crawl_data
+  - url: 
+  - config_name: 시그널
+  - original_file: SIGNAL-LHPRXQT3PBNFY_single_extract_body_SKIET 3000억 증자 떠받친 ABL 1000억 시장 나와 [시그널] _ SIGNAL.txt
+  - doc_id: crawl_509557eb9c7c
+
+[Document Content Preview (First 300 chars)]:
+# SKIET 3000억 증자 떠받친 ABL 1000억 시장 나와 [시그널] _ SIGNAL  **출처**: 시그널 **일자**: 2026-07-13  ---  폴란드 실롱스크주 소재 SK아이이테크놀로지(SKIET)의 분리막 공장 전경. SK이노베이션  SK이노베이션 자회사 SK아이이테크놀로지(SKIET)의 유상증자와 연결된 1000억 원 규모 유동화대출(ABL)이 시장에 나왔다.  9일 투자은행(IB) 업계에 따르면 최근 미래에셋증권은 ABL 1000억 원에 대한 셀다운 마케팅에 착수했다. 해당 ABL은 지난해 8월 SKIET가 
+==================================================
+

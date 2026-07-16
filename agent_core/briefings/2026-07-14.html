@@ -1,0 +1,721 @@
+<div class="sk-premium-newsletter">
+  <style>
+    @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+
+    .sk-premium-newsletter{
+      font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+      color:#e2e8f0;
+      background:
+        radial-gradient(circle at 10% 20%, rgba(99,102,241,0.22), transparent 28%),
+        radial-gradient(circle at 90% 10%, rgba(16,185,129,0.18), transparent 25%),
+        radial-gradient(circle at 80% 80%, rgba(59,130,246,0.18), transparent 30%),
+        linear-gradient(135deg, #0f172a 0%, #111827 45%, #1e293b 100%);
+      padding:28px;
+      border-radius:28px;
+      box-shadow:0 24px 80px rgba(2,6,23,0.45);
+      border:1px solid rgba(255,255,255,0.12);
+      backdrop-filter:blur(18px);
+      -webkit-backdrop-filter:blur(18px);
+    }
+    .sk-wrap{max-width:1400px;margin:0 auto;}
+    .hero{
+      display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;
+      padding:26px 28px;
+      border-radius:24px;
+      background:rgba(255,255,255,0.08);
+      border:1px solid rgba(255,255,255,0.16);
+      box-shadow:0 8px 32px rgba(15,23,42,0.28);
+      backdrop-filter:blur(20px);
+      -webkit-backdrop-filter:blur(20px);
+      margin-bottom:24px;
+    }
+    .hero h1{margin:0;font-size:2rem;letter-spacing:-0.03em;color:#f8fafc;}
+    .hero p{margin:8px 0 0 0;color:#cbd5e1;font-size:0.98rem;}
+    .hero .meta{
+      padding:12px 16px;border-radius:16px;background:rgba(255,255,255,0.08);
+      border:1px solid rgba(255,255,255,0.14); color:#e2e8f0; font-size:0.92rem;
+    }
+    .section{
+      margin-top:22px;
+      padding:24px;
+      border-radius:24px;
+      background:rgba(255,255,255,0.07);
+      border:1px solid rgba(255,255,255,0.14);
+      box-shadow:0 10px 30px rgba(15,23,42,0.22);
+      backdrop-filter:blur(18px);
+      -webkit-backdrop-filter:blur(18px);
+    }
+    .section-title{
+      display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+      margin-bottom:18px;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,0.12);
+    }
+    .section-title h2{margin:0;font-size:1.45rem;color:#f8fafc;letter-spacing:-0.02em;}
+    .section-title span{font-size:0.9rem;color:#cbd5e1;}
+    .grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+    .grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;}
+    .org-block{
+      padding:18px;border-radius:20px;background:rgba(255,255,255,0.06);
+      border:1px solid rgba(255,255,255,0.12);
+      box-shadow:inset 0 1px 0 rgba(255,255,255,0.08), 0 8px 24px rgba(2,6,23,0.18);
+    }
+    .org-block h3{
+      margin:0 0 14px 0;font-size:1.05rem;color:#dbeafe;letter-spacing:-0.01em;
+      display:flex;align-items:center;gap:8px;
+    }
+    .badge{
+      display:inline-block;padding:5px 10px;border-radius:999px;
+      background:rgba(79,70,229,0.18);border:1px solid rgba(129,140,248,0.28);
+      color:#c7d2fe;font-size:0.78rem;font-weight:600;
+    }
+    .strategy-card{
+      padding:18px; border-radius:18px; background:rgba(255,255,255,0.08);
+      border:1px solid rgba(255,255,255,0.14); box-shadow:0 8px 24px rgba(15,23,42,0.18);
+    }
+    .strategy-card h3{margin:0 0 10px 0;color:#f8fafc;font-size:1.08rem;}
+    .strategy-card p{margin:0 0 10px 0;color:#dbe4f0;line-height:1.6;font-size:0.95rem;}
+    .strategy-card ul{margin:0;padding-left:18px;color:#cbd5e1;line-height:1.6;font-size:0.93rem;}
+    .news-card{
+      padding:15px; margin-bottom:15px; border-radius:10px; background:rgba(255,255,255,0.7);
+      box-shadow:0 4px 6px rgba(0,0,0,0.05); border:1px solid rgba(255,255,255,0.8);
+      transition:transform 0.2s, box-shadow 0.2s;
+    }
+    .news-card:hover{transform:translateY(-2px); box-shadow:0 8px 12px rgba(0,0,0,0.1);}
+    .news-card h3{margin-top:0; color:#1e293b; font-size:1.1rem; line-height:1.4;}
+    .news-card p{color:#475569; font-size:0.95rem; margin-bottom:10px; line-height:1.55;}
+    .news-card details summary{
+      cursor:pointer; font-weight:bold; color:#4f46e5; margin-top:10px; outline:none;
+      list-style:none;
+    }
+    .news-card details summary::-webkit-details-marker{display:none;}
+    .news-card details[open] summary{color:#3730a3;}
+    .news-card a{color:#059669; font-weight:bold; display:block; margin-top:10px; text-decoration:none;}
+    .news-card a:hover{text-decoration:underline;}
+    .footer-note{
+      margin-top:20px;padding:14px 16px;border-radius:16px;
+      background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);
+      color:#cbd5e1;font-size:0.88rem;
+    }
+    @media (max-width:1100px){
+      .grid-3,.grid-2{grid-template-columns:1fr;}
+    }
+  </style>
+
+  <div class="sk-wrap">
+    <div class="hero">
+      <div>
+        <h1>SK이노베이션 Morning Policy & Market Brief</h1>
+        <p>에너지·배터리·정유·전력·수소 이슈를 중심으로 경영진용 핵심 시그널만 선별한 프리미엄 브리프</p>
+      </div>
+      <div class="meta">
+        <div><strong>기준일</strong> 2026.07.14 아침</div>
+        <div><strong>분석범위</strong> 최근 7일 요약 데이터</div>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="section-title">
+        <h2>💡 오늘의 추천 Comm. 전략 (Recommended Strategy)</h2>
+        <span>정책·시장·규제 시그널 종합 액션 플랜</span>
+      </div>
+      <div class="grid-3">
+        <div class="strategy-card">
+          <h3>1) “에너지 안보 + 공급 안정” 메시지를 선제 강화</h3>
+          <p>중동정세 긴장에 따른 정부의 원유 수급 긴급 점검, 석유화학 안전관리 점검, 석유 및 석유대체연료 사업법 개정안 발의가 동시에 등장했습니다. SK이노베이션은 단순 업황 코멘트보다 <strong>국가 에너지 공급 안정의 실행 주체</strong>라는 포지션을 전면화할 필요가 있습니다.</p>
+          <ul>
+            <li>오늘 중 대외 메시지 초안에 <strong>원유·석유제품 수급 안정, 비상 대응 체계, 안전운영</strong> 3축 문구 반영</li>
+            <li>SK에너지·SK인천석유화학 관점의 <strong>정유/석유화학 설비 안전관리 및 공급망 대응 Q&amp;A</strong> 사전 배포</li>
+            <li>SAF·석유대체연료 법안 관련해 “수출 경쟁력·제도 합리화 필요” 입장 정리</li>
+          </ul>
+        </div>
+        <div class="strategy-card">
+          <h3>2) “전력·ESS·재생에너지 연계 사업자” 서사를 확대</h3>
+          <p>전력거래소의 직접구매제도, VPP, ESS 중앙계약시장, MMS 오픈, 신재생 데이터 규격 변경, 전기본 토론회 등은 전력시장 제도 변화가 빨라지고 있음을 보여줍니다. SK E&amp;S 및 그룹 전력 포트폴리오와 연결해 <strong>전력시장 고도화 수혜·기여 기업</strong> 이미지를 강화해야 합니다.</p>
+          <ul>
+            <li>SK E&amp;S/관련 조직 중심으로 <strong>전력시장 제도 변화 대응 태스크</strong> 즉시 점검</li>
+            <li>ESS·VPP·PPA·재생에너지·전력도매가격(SMP) 관련 대외 설명자료 업데이트</li>
+            <li>한국전력·전력거래소·산업부 접점 이슈를 묶은 <strong>정책 캘린더형 브리핑</strong> 운영</li>
+          </ul>
+        </div>
+        <div class="strategy-card">
+          <h3>3) “배터리 순환경제·차세대 기술” 이중 프레임으로 투자심리 방어</h3>
+          <p>폐배터리 리튬 회수 기술, 자동차관리법 개정안, 유럽·중국·미국의 전고체 배터리 경쟁, SK아이이테크놀로지 자금조달 이슈가 함께 부각됐습니다. SK온·SKIET 관련 커뮤니케이션은 단기 자금 이슈보다 <strong>기술·재활용·제도 대응력</strong>을 묶어 설명해야 합니다.</p>
+          <ul>
+            <li>SK온·SK아이이테크놀로지 관련 <strong>기술 로드맵 + 순환경제 + 글로벌 생산거점</strong> 메시지 재정렬</li>
+            <li>폐배터리·리튬 회수·배터리 재사용 법제 변화에 대한 그룹 관점 코멘트 준비</li>
+            <li>최태원·SK 브랜드 노출 기사와 연계해 “장기 투자와 기술 리더십” 프레임 유지</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">
+        <h2>🌐 해외 주요 동향 (Global)</h2>
+        <span>글로벌 규제·기술·시장 변화</span>
+      </div>
+      <div class="grid-2">
+        <div class="org-block">
+          <h3>🇪🇺 EU 입법·지속가능성 <span class="badge">EU Parliament / T&amp;E</span></h3>
+
+          <div class="news-card">
+            <h3>Company law: sustainability reporting standards 채택 시한 조정</h3>
+            <p>EU가 특정 업종 및 제3국 기업 대상 지속가능성 보고기준 채택 시한을 조정하며 공시 일정의 예측 가능성을 다시 손보고 있습니다.</p>
+            <details data-filepath="crawler/EU 입법관찰소/2026-07-13_Company law_ time limits for the adoption of sustainability _d080.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0368(COD)" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>Certain corporate sustainability reporting and due diligence requirements: application dates (Omnibus I)</h3>
+            <p>EU 옴니버스 패키지가 지속가능성 공시·실사 의무의 적용 시점을 재조정하며 기업 부담과 시행 속도 사이 균형을 모색하고 있습니다.</p>
+            <details data-filepath="crawler/EU 입법관찰소/2026-07-13_Certain corporate sustainability reporting and due diligence_3bed.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0044(COD)" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>Certain corporate sustainability reporting and due diligence requirements (Omnibus I)</h3>
+            <p>EU의 공시·실사 규제 완화 및 정비 논의가 이어지며 한국 대기업의 유럽 대응 전략도 일정 재점검이 필요해졌습니다.</p>
+            <details data-filepath="crawler/EU 입법관찰소/2026-07-13_Certain corporate sustainability reporting and due diligence_9b2c.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0045(COD)" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>Why e-fuels in cars make no economic or environmental sense</h3>
+            <p>유럽 교통환경연맹은 승용차용 e-fuel이 경제성과 환경성 모두에서 비효율적이라며 전기차 중심 전환 논리를 재강조했습니다.</p>
+            <details data-filepath="crawler/유럽 교통환경연맹/2026-07-13_Why e-fuels in cars make no economic or environmental sense_78ac.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://www.transportenvironment.org/articles/why-e-fuels-cars-make-no-economic-or-environmental-sense" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+        </div>
+
+        <div class="org-block">
+          <h3>🔋 글로벌 배터리 산업 <span class="badge">Battery News</span></h3>
+
+          <div class="news-card">
+            <h3>Solid-State Batteries “Made in Europe”: ProLogium, 덩케르크에서 본격 착공</h3>
+            <p>유럽 현지 전고체 배터리 생산기반 구축이 가시화되며 차세대 배터리의 지역 내 공급망 경쟁이 빨라지고 있습니다.</p>
+            <details data-filepath="crawler/배터리뉴스/2026-07-13_Solid-State Batteries “Made in Europe”_ How ProLogium Is Bre_a72c.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://battery-news.de/en/2026/07/10/solid-state-batteries-made-in-europe-how-prologium-is-breaking-ground-in-dunkirk" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>QuantumScape and Honda, 전고체 배터리 연구 협력</h3>
+            <p>미국 배터리 개발사와 완성차의 공동 연구가 확대되며 전고체 상용화 경쟁이 OEM-기술사 연합전으로 전개되고 있습니다.</p>
+            <details data-filepath="crawler/배터리뉴스/2026-07-13_QuantumScape and Honda Agree to Collaborate on Solid-State B_b699.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://battery-news.de/en/2026/06/22/quantumscape-and-honda-agree-to-collaborate-on-solid-state-battery-research" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>AESC, BMW ‘New Class’용 46120 셀 양산 개시</h3>
+            <p>대형 원통형 셀 양산이 본격화되며 배터리 폼팩터 경쟁이 기술이 아닌 생산 실행력 단계로 이동하고 있습니다.</p>
+            <details data-filepath="crawler/배터리뉴스/2026-07-13_AESC Begins Mass Production of 46120 Cells for BMW’s “New Cl_6027.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://battery-news.de/en/2026/07/10/aesc-begins-mass-production-of-46120-cells-for-bmws-new-class" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>Dongfeng, 2027년까지 전고체 배터리 전기차 5만대 인도 계획</h3>
+            <p>중국 완성차 업체가 전고체 배터리 탑재 차량의 구체적 물량 목표를 제시하며 상용화 속도를 끌어올리고 있습니다.</p>
+            <details data-filepath="crawler/배터리뉴스/2026-07-08_Dongfeng Plans 50,000 Solid-State Battery Electric Car Deliv_0961.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://battery-news.de/en/2026/07/13/dongfeng-plans-50000-solid-state-battery-electric-car-deliveries-by-2027" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>Nio, 상하이에 배터리 연구센터 설립 추진</h3>
+            <p>중국 EV 기업이 자체 배터리 R&amp;D 역량을 강화하며 소재·셀·팩 통합 경쟁력을 높이는 흐름이 이어지고 있습니다.</p>
+            <details data-filepath="crawler/배터리뉴스/2026-07-07_Nio Plans Battery Research Center in Shanghai_86ab.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://battery-news.de/en/2026/07/09/nio-plans-battery-research-center-in-shanghai" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+        </div>
+
+        <div class="org-block">
+          <h3>🌍 글로벌 에너지·모빌리티 <span class="badge">ICCT / The smarter E</span></h3>
+
+          <div class="news-card">
+            <h3>The smarter E Europe: 24/7 재생에너지 공급 경로 조명</h3>
+            <p>유럽 에너지 전환 담론이 단순 재생에너지 확대에서 24/7 공급 안정성과 시스템 통합으로 이동하고 있습니다.</p>
+            <details data-filepath="crawler/배터리뉴스/2026-07-13_The smarter E Europe_ Film showcases pathways to 24_7 renewa_f64e.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://battery-news.de/en/2026/06/19/the-smarter-e-europe-film-showcases-pathways-to-24-7-renewable-energy-supply" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>ASSESSMENT OF REAL-WORLD VEHICLE EMISSIONS IN BOGOTÁ, COLOMBIA</h3>
+            <p>실도로 차량 배출 연구가 강화되며 글로벌 모빌리티 규제는 인증값보다 실제 운행 데이터 중심으로 진화하고 있습니다.</p>
+            <details data-filepath="crawler/International Council on Clean Transportation/2026-07-13_ASSESSMENT OF REAL-WORLD VEHICLE EMISSIONS IN BOGOTÁ, COLOMB_eb41.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://theicct.org/publication/assessment-of-real-world-vehicle-emissions-in-bogota-colombia-jun26" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+        </div>
+
+        <div class="org-block">
+          <h3>🌐 글로벌 시장·임팩트 생태계 <span class="badge">The Butter</span></h3>
+
+          <div class="news-card">
+            <h3>글로벌 시장은 기술보다 항로를 먼저 묻는다</h3>
+            <p>해외 진출에서는 기술력만큼 현지 네트워크와 시장 진입 경로 설계가 중요하다는 점이 다시 확인됐습니다.</p>
+            <details data-filepath="crawler/The butter/2026-07-13_글로벌 시장은 기술보다 항로를 먼저 묻는다 [미국의 임팩트 생태계]_3739.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://www.thebutter.org/news/articleView.html?idxno=2917" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>아태 임팩트 스타트업들 서울 집결... ‘글로벌 임팩트프러너’ 데모데이 개최</h3>
+            <p>기후위기·순환경제 해법을 내세운 아태 스타트업 교류가 확대되며 ESG 협업 파트너 발굴 기회가 커지고 있습니다.</p>
+            <details data-filepath="crawler/The butter/2026-07-13_아태 임팩트 스타트업들 서울 집결... ‘글로벌 임팩트프러너’ 데모데이 개최_50ae.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://www.thebutter.org/news/articleView.html?idxno=2913" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">
+        <h2>🇰🇷 국내 주요 동향 (Domestic)</h2>
+        <span>정책·법안·시장·SK 관련 이슈</span>
+      </div>
+      <div class="grid-2">
+
+        <div class="org-block">
+          <h3>🏛 산업통상자원부 <span class="badge">정유·석유화학·공급망</span></h3>
+
+          <div class="news-card">
+            <h3>정부, 중동정세 긴장 재고조에 원유 수급상황 긴급 점검</h3>
+            <p>중동 리스크 재부각으로 정부가 원유 수급을 긴급 점검하면서 정유·석유 공급 안정 이슈가 다시 최우선 현안으로 부상했습니다.</p>
+            <details data-filepath="crawler/산업부_보도자료/2026-07-13_(참고자료)정부, 중동정세 긴장 재고조에 원유 수급상황 긴급 점검_2d5e.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172016/view?mno=&pageIndex=1&rowPageC=0&displayAuthor=&searchCategory=0&schClear=on&startDtD=&endDtD=&searchCondition=1&searchKeyword=" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>석유화학 업계 안전관리현황 집중 점검</h3>
+            <p>산업부가 석유화학 업계 안전관리 현황을 집중 점검하며 화학 설비 운영 기업의 안전 커뮤니케이션 중요성이 커졌습니다.</p>
+            <details data-filepath="crawler/산업부_보도자료/2026-07-10_석유화학 업계 안전관리현황 집중 점검_f9e0.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172012/view?mno=&pageIndex=1&rowPageC=0&displayAuthor=&searchCategory=0&schClear=on&startDtD=&endDtD=&searchCondition=1&searchKeyword=" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>RE100 산단 TF 관련 산업부 설명자료</h3>
+            <p>RE100 산단 TF 실효성 논란에 대해 정부가 반박에 나서며 산업단지 전력·재생에너지 정책의 실행력 논쟁이 이어지고 있습니다.</p>
+            <details data-filepath="crawler/산업부_보도설명자료/2026-07-13_(설명자료)RE100 산단 TF가 1년간 제 기능을 못했다는 보도는 사실과 다릅니다_1ba4.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://www.motir.go.kr/kor/article/ATCLe0854704d/172021/view?mno=&pageIndex=1&rowPageC=0&displayAuthor=&schClear=on&startDtD=&endDtD=&searchCondition=1&searchKeyword=" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>한-UAE, 핵심자원 공급망 및 산업협력 고도화</h3>
+            <p>정부가 UAE와 핵심자원 공급망 협력을 고도화하며 에너지·자원 외교가 기업 공급망 안정과 직결되는 흐름을 보였습니다.</p>
+            <details data-filepath="crawler/산업부_보도자료/2026-07-08_한-UAE, 핵심자원 공급망 및 산업협력 고도화_dba2.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172002/view?mno=&pageIndex=2&rowPageC=0&displayAuthor=&searchCategory=0&schClear=on&startDtD=&endDtD=&searchCondition=1&searchKeyword=" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>한-몽 간 유통물류·핵심광물 협력 강화</h3>
+            <p>몽골과의 핵심광물 협력 강화는 배터리 밸류체인과 자원 확보 전략 측면에서 국내 기업에 의미 있는 외교 시그널입니다.</p>
+            <details data-filepath="crawler/산업부_보도자료/2026-07-10_(참고자료)한-몽 간 유통물류⋅핵심광물 협력 강화_d0cc.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172010/view?mno=&pageIndex=2&rowPageC=0&displayAuthor=&searchCategory=0&schClear=on&startDtD=&endDtD=&searchCondition=1&searchKeyword=" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>산업장관, 몽골과 핵심광물 협력 강화 및 동반진출 지원</h3>
+            <p>정부가 몽골과 핵심광물 협력 및 기업 동반진출 지원을 병행하며 자원외교의 산업 연계성을 높이고 있습니다.</p>
+            <details data-filepath="crawler/산업부_보도자료/2026-07-10_(참고자료)산업장관, 몽골과 핵심광물 협력 강화 및 유통·소비재 동반진출 지원_696a.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172013/view?mno=&pageIndex=1&rowPageC=0&displayAuthor=&searchCategory=0&schClear=on&startDtD=&endDtD=&searchCondition=1&searchKeyword=" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+        </div>
+
+        <div class="org-block">
+          <h3>⚡ 전력거래소(KPX)·한국전력 연계 <span class="badge">전력·ESS·VPP</span></h3>
+
+          <div class="news-card">
+            <h3>전력시장 직접구매제도 적용 각종 단가 및 계수 안내</h3>
+            <p>직접구매제도 적용 단가와 계수가 공지되며 전력 수요자·사업자의 비용 구조와 계약 전략 재점검이 필요해졌습니다.</p>
+            <details data-filepath="crawler/전력거래소_공지사항/2026-07-13_전력시장 직접구매제도 적용 각종 단가 및 계수 안내('26.7.1.~)_251e.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://new.kpx.or.kr/board.es?mid=a10501010000&bid=0042&act=view&list_no=77710" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>'26년도 ESS 중앙계약시장 입찰공고 관련 사업자 의견 수렴</h3>
+            <p>ESS 중앙계약시장 입찰 설계가 본격화되며 저장장치 사업자의 수익모델과 참여 조건이 중요한 정책 변수로 떠올랐습니다.</p>
+            <details data-filepath="crawler/전력거래소_공지사항/2026-07-13_'26년도 ESS 중앙계약시장 입찰공고 개설 관련 사업자 의견 수렴 관련 안내사항_edc1.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://new.kpx.or.kr/board.es?mid=a10501010000&bid=0042&act=view&list_no=77393" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>VPP사업자 및 재생e 입찰제 참여 발전사업자 대상 제도 개선 간담회</h3>
+            <p>VPP와 재생에너지 입찰제 개선 논의가 진행되며 분산자원 통합운영 사업의 제도 정비가 빨라지고 있습니다.</p>
+            <details data-filepath="crawler/전력거래소_공지사항/2026-07-13_VPP사업자 및 재생e 입찰제 참여 발전사업자 대상 제도 개선 간담회 시행_7e33.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://new.kpx.or.kr/board.es?mid=a10501010000&bid=0042&act=view&list_no=77367" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>전력거래시스템(MMS) 신규 오픈 안내</h3>
+            <p>전력거래시스템 개편은 시장 참여자의 운영 프로세스와 데이터 연계 체계에 직접 영향을 줄 수 있는 변화입니다.</p>
+            <details data-filepath="crawler/전력거래소_공지사항/2026-07-13_전력거래시스템(MMS) 신규 오픈 안내_70de.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://new.kpx.or.kr/board.es?mid=a10501010000&bid=0042&act=view&list_no=77467" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>신재생자료취득장치 기술규격서 변경 예정 사전 안내</h3>
+            <p>전력거래소와 한국전력 간 신재생 데이터 공동활용 계획이 구체화되며 계측·연계 표준 대응이 중요해졌습니다.</p>
+            <details data-filepath="crawler/전력거래소_공지사항/2026-07-13_신재생자료취득장치 기술규격서 변경 예정에 따른 사전 안내_7a71.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://new.kpx.or.kr/board.es?mid=a10501010000&bid=0042&act=view&list_no=77727" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>제12차 전기본 공개토론회(전력수요 전망) 개최</h3>
+            <p>전력수요 전망 논의가 본격화되며 산업용 전력, 데이터센터, 전기화 수요 증가가 정책 설계의 핵심 변수로 부상했습니다.</p>
+            <details data-filepath="crawler/전력거래소_공지사항/2026-07-13_제12차 전기본 공개토론회(3차, 전력수요 전망) 개최_625d.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://new.kpx.or.kr/board.es?mid=a10501010000&bid=0042&act=view&list_no=77176" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>KPX형 AI 도입을 위한 이해관계자 설문조사</h3>
+            <p>전력거래소가 AI 기반 업무·서비스 도입을 추진하며 전력시장 운영의 디지털 전환이 가속화되고 있습니다.</p>
+            <details data-filepath="crawler/전력거래소_공지사항/2026-07-13_KPX形 AI 도입을 위한 이해관계자 설문조사_e367.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://new.kpx.or.kr/board.es?mid=a10501010000&bid=0042&act=view&list_no=77679" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+        </div>
+
+        <div class="org-block">
+          <h3>🌱 기후에너지부·에너지공단 <span class="badge">재생에너지·전력·수소</span></h3>
+
+          <div class="news-card">
+            <h3>국내 최초, 호남의 재생에너지 계통제약 배전망 ESS로 해소</h3>
+            <p>재생에너지 계통제약 해소를 위한 배전망 ESS 실증이 본격화되며 전력망 유연성 시장의 사업 기회가 확대되고 있습니다.</p>
+            <details data-filepath="crawler/기후에너지부_보도자료/2026-07-10_국내 최초, 호남의 재생에너지 계통제약 배전망 에너지저장장치로 해소해 나간다_24a8.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardId=1876770&boardMasterId=939&boardCategoryId=&decorator=" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>태안해상풍력 민관 공동개발 추진</h3>
+            <p>해상풍력 민관 공동개발이 추진되며 국내 풍력 프로젝트의 사업 구조와 참여 기회가 확대되는 흐름입니다.</p>
+            <details data-filepath="crawler/기후에너지부_보도자료/2026-07-08_태안해상풍력 민관 공동개발 추진_1e43.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://mcee.go.kr/home/web/board/read.do?pagerOffset=10&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardId=1876220&boardMasterId=939&boardCategoryId=&decorator=" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>2026년 재생에너지보급(주택지원) 사업 추가 지원 공고</h3>
+            <p>주택용 재생에너지 보급 추가 지원이 공고되며 분산형 태양광 시장의 하반기 수요 확대가 예상됩니다.</p>
+            <details data-filepath="crawler/기후에너지부_공지사항/2026-07-09_2026년 재생에너지보급(주택지원) 사업 추가 지원 공고_d943.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10524&orgCd=&boardId=1876520&boardMasterId=39&boardCategoryId=&decorator=" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>2026년 재생에너지보급(건물지원)사업 추가 지원 공고</h3>
+            <p>건물지원 사업 추가 공고는 상업·공공 건물의 태양광 및 신재생 설비 투자 확대 신호로 해석됩니다.</p>
+            <details data-filepath="crawler/기후에너지부_공지사항/2026-07-09_2026년 재생에너지보급(건물지원)사업 추가 지원 공고_8eb7.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10524&orgCd=&boardId=1876530&boardMasterId=39&boardCategoryId=&decorator=" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>2026년 가정형(베란다) 태양광 보급사업 지원 공고</h3>
+            <p>소형 태양광 보급 확대는 소비자 접점형 재생에너지 정책이 생활밀착형으로 확장되고 있음을 보여줍니다.</p>
+            <details data-filepath="crawler/기후에너지부_공지사항/2026-07-13_2026년 가정형(베란다) 태양광 보급사업 지원 공고_16e2.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10524&orgCd=&boardId=1876990&boardMasterId=39&boardCategoryId=&decorator=" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>바이오가스를 활용한 도심형 청정수소 생산시설 준공</h3>
+            <p>바이오가스 기반 청정수소 생산시설 준공은 수소 공급 다변화와 도시형 수소 인프라 확장 가능성을 보여줍니다.</p>
+            <details data-filepath="crawler/기후에너지부_보도자료/2026-07-08_바이오가스를 활용한 도심형 청정수소 생산시설 준공_2bf5.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://mcee.go.kr/home/web/board/read.do?pagerOffset=10&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardId=1876230&boardMasterId=939&boardCategoryId=&decorator=" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>신·재생에너지 설비의 지원 등에 관한 규정 일부개정고시안 행정예고</h3>
+            <p>재생에너지 설비 지원 규정 개정 예고는 향후 보급사업 참여 조건과 지원 체계 변화 가능성을 시사합니다.</p>
+            <details data-filepath="crawler/기후에너지부_행정예고/2026-07-09_신·재생에너지 설비의 지원 등에 관한 규정 일부개정고시안 행정예고_e63e.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10557&orgCd=&boardId=1874100&boardMasterId=827&boardCategoryId=&decorator=" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+        </div>
+
+        <div class="org-block">
+          <h3>🚗 수소·석유 유관기관 <span class="badge">한국자동차환경협회 / 한국석유관리원</span></h3>
+
+          <div class="news-card">
+            <h3>‘26년도 수소충전소 설치 및 운영 민간보조사업 추진 계획 안내</h3>
+            <p>2026년 수소충전소 설치·운영 보조사업 계획이 제시되며 수소 인프라 투자 일정이 구체화되고 있습니다.</p>
+            <details data-filepath="crawler/한국자동차환경협회_사업공고/2026-07-13_｢′26년도 수소충전소 설치 및 운영 민간보조사업｣ 관련 사업 추진 계획 안내_c9ac.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://www.aea.or.kr/notify/businessView.do?pageIndex=1&idx=46832&searchValue=" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>‘26년 수소전기자동차 충전소 설치 민간자본보조사업(1차) 공고</h3>
+            <p>액화·특수·일반·이동식·증설 유형을 포함한 1차 공고가 나오며 수소충전소 사업자 참여 기회가 열렸습니다.</p>
+            <details data-filepath="crawler/한국자동차환경협회_사업공고/2026-07-13_「′26년 수소전기자동차 충전소 설치 민간자본보조사업(1차)」 사업자 공개모집 공고(액화, 특수, 일반, 이_07ac.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://www.aea.or.kr/notify/businessView.do?pageIndex=1&idx=46833&searchValue=" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>‘26년 수소전기자동차 충전소 설치 민간자본보조사업(2차) 공고</h3>
+            <p>2차 공고까지 이어지며 수소충전소 보급 속도와 사업자 경쟁이 동시에 확대되는 양상입니다.</p>
+            <details data-filepath="crawler/한국자동차환경협회_사업공고/2026-07-13_「′26년 수소전기자동차 충전소 설치 민간자본보조사업(2차)」 사업자 공개모집 공고(액화, 특수, 일반, 이_44b9.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://www.aea.or.kr/notify/businessView.do?pageIndex=1&idx=47239&searchValue=" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>2026년 상반기 수소충전소 운영사업자 연료비 민간경상보조사업 신청 공고</h3>
+            <p>수소충전소 운영사업자 대상 연료비 보조가 공고되며 운영 수익성 보완 장치가 마련되고 있습니다.</p>
+            <details data-filepath="crawler/한국자동차환경협회_사업공고/2026-07-13_[한자협 제2026-019호] 2026년 상반기 수소충전소 운영사업자 연료비 민간경상보조사업 신청 공고_585c.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://www.aea.or.kr/notify/businessView.do?pageIndex=1&idx=47278&searchValue=" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>'25년 수소 운송장비 구매지원 공모사업 공고</h3>
+            <p>수송용 수소 공급 활성화를 위한 운송장비 구매지원이 추진되며 수소 물류 인프라 확장 기반이 강화되고 있습니다.</p>
+            <details data-filepath="crawler/한국석유관리원_공지사항/2026-07-13_[알림]'25년 수소 운송장비 구매지원 공모사업 공고_e3af.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://www.kpetro.or.kr/lay1/bbs/S1T52C254/A/1/view.do?article_seq=14425&cpage=2&rows=10&condition=&keyword=" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>한국석유관리원, 국민참여형 예산사업 아이디어 공모 결과 알림</h3>
+            <p>석유관리원은 예산사업 아이디어 공모 결과를 공개하며 석유 유관 공공기관의 정책 참여형 운영 기조를 이어갔습니다.</p>
+            <details data-filepath="crawler/한국석유관리원_공지사항/2026-07-13_「국민참여형 예산사업 아이디어 공모」결과 알림_660e.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://www.kpetro.or.kr/lay1/bbs/S1T52C254/A/1/view.do?article_seq=14619&cpage=2&rows=10&condition=&keyword=" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+        </div>
+
+        <div class="org-block">
+          <h3>⚖ 국회·법안 <span class="badge">석유·SAF·배터리</span></h3>
+
+          <div class="news-card">
+            <h3>석유 및 석유대체연료 사업법 일부개정법률안 발의</h3>
+            <p>SAF와 바이오선박유 등 석유대체연료 수요 확대에 맞춰 수입·혼합·수출 규제 합리화 논의가 본격화됐습니다.</p>
+            <details data-filepath="crawler/의안정보시스템_법안발의/2026-07-13_[2219921] 석유 및 석유대체연료 사업법 일부개정법률안(박균택의원 등 17인)_ea5e.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Q2O6P0N7O0K8I1J6H1I0G3H6O4P2O8" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>석유 및 석유대체연료 사업법 일부개정법률안 심사정보</h3>
+            <p>동일 법안의 심사정보가 공개되며 SAF·석유대체연료 제도 정비의 입법 진행 상황을 추적할 필요가 커졌습니다.</p>
+            <details data-filepath="crawler/billinformation_proposal_bak/2026-07-13_[2219921] 석유 및 석유대체연료 사업법 일부개정법률안(박균택의원 등 17인) _ 심사정보_5a0a.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="http://localhost:8001/api/wikis/view?filepath=crawler/billinformation_proposal_bak/2026-07-13_[2219921] 석유 및 석유대체연료 사업법 일부개정법률안(박균택의원 등 17인) _ 심사정보_5a0a.md" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>자동차관리법 일부개정법률안 발의</h3>
+            <p>전기차 배터리 소유권 분리와 재사용 기반 마련 논의가 제도권에 진입하며 배터리 서비스 모델 확장 가능성이 커졌습니다.</p>
+            <details data-filepath="crawler/의안정보시스템_법안발의/2026-07-10_[2219903] 자동차관리법 일부개정법률안(손명수의원 등 11인)_5ed8.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_L2K6L0J7K0R7S1R3P5P2O3P2W2X8V0" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>자동차관리법 일부개정법률안 심사정보</h3>
+            <p>배터리 대여·재사용 관련 법안 심사정보가 공개되며 전기차 배터리 자산화 모델의 제도 기반이 주목받고 있습니다.</p>
+            <details data-filepath="crawler/billinformation_proposal_bak/2026-07-13_[2219903] 자동차관리법 일부개정법률안(손명수의원 등 11인) _ 심사정보_c9b6.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="http://localhost:8001/api/wikis/view?filepath=crawler/billinformation_proposal_bak/2026-07-13_[2219903] 자동차관리법 일부개정법률안(손명수의원 등 11인) _ 심사정보_c9b6.md" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>탄소중립·녹색성장 기본법 일부개정법률안 발의</h3>
+            <p>탄소중립 이행 과정에서 산업 전환 지원을 강화하는 법안이 발의되며 기업 지원정책의 범위 확대 가능성이 제기됩니다.</p>
+            <details data-filepath="crawler/의안정보시스템_법안발의/2026-07-10_[2219908] 기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법 일부개정법률안(김용태의원 등 10인)_07f0.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_G2E6F0N7O0M8M1L5J5K8S3T3R9P4Q8" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>탄소중립·녹색성장 기본법 일부개정법률안 심사정보</h3>
+            <p>녹색산업 전환 지원 법안의 심사정보가 공개되며 향후 기업 지원제도 구체화 여부를 지켜볼 필요가 있습니다.</p>
+            <details data-filepath="crawler/billinformation_proposal_bak/2026-07-13_[2219908] 기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법 일부개정법률안(김용태의원 등 10인) _ 심_9114.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="http://localhost:8001/api/wikis/view?filepath=crawler/billinformation_proposal_bak/2026-07-13_[2219908] 기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법 일부개정법률안(김용태의원 등 10인) _ 심_9114.md" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+        </div>
+
+        <div class="org-block">
+          <h3>🏢 SK 그룹·자본시장 <span class="badge">최태원 / SK / SK이노베이션 / SKIET</span></h3>
+
+          <div class="news-card">
+            <h3>나스닥 성공 데뷔한 SK하이닉스 ADR… 韓 본주도 상승세 탈까</h3>
+            <p>최태원 회장과 SK 주요 경영진이 참여한 ADR 상장 이벤트로 SK 브랜드의 글로벌 자본시장 노출이 확대됐습니다.</p>
+            <details data-filepath="crawler/시그널/2026-07-12_나스닥 성공 데뷔한 SK하이닉스 ADR… 韓 본주도 상승세 탈까_1af4.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://signal.sedaily.com/article/20066718" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>SKIET 3000억 증자 떠받친 ABL 1000억 시장 나와</h3>
+            <p>SK아이이테크놀로지의 유상증자와 연계된 유동화대출이 시장에 나오며 SK이노베이션 배터리 밸류체인 자금조달 이슈가 부각됐습니다.</p>
+            <details data-filepath="crawler/시그널/2026-07-09_SKIET 3000억 증자 떠받친 ABL 1000억 시장 나와 [시그널]_c8bc.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://signal.sedaily.com/article/20065974" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>SK/최대주주등소유주식변동신고서 공시</h3>
+            <p>SK의 최대주주등 소유주식 변동 공시가 나오며 지배구조·시장 해석 관련 모니터링 필요성이 높아졌습니다.</p>
+            <details data-filepath="crawler/DART/2026-07-07_SK_최대주주등소유주식변동신고서_2026.07.07_a764.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260707800477" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>급락에도 ‘반도체 홀릭’… SK하닉·삼전 순매수 1, 2위</h3>
+            <p>시장 급락 속에서도 투자자들이 SK와 SK하이닉스를 순매수하며 SK 브랜드에 대한 위험선호가 유지되는 모습입니다.</p>
+            <details data-filepath="crawler/시그널/2026-07-13_급락에도 ‘반도체 홀릭’…SK하닉·삼전 순매수 1, 2위 [주식 초고수는 지금]_bc8f.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://signal.sedaily.com/article/20067033" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>코스피 매도 사이드카 발동… SK하닉 200만 원선 밑으로</h3>
+            <p>국내 증시 급락과 함께 SK하이닉스 주가 변동성이 확대되며 그룹 전반의 시장 심리 관리 필요성이 커졌습니다.</p>
+            <details data-filepath="crawler/시그널/2026-07-13_코스피 매도 사이드카 발동…SK하닉 200만 원선 밑으로 [마켓시그널]_c9de.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://signal.sedaily.com/article/20066942" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>“SK와 함께하는 꿈 탐색: 지역아동센터 아동 진로 개발 프로그램”</h3>
+            <p>SK 브랜드가 지역아동센터 진로개발 프로그램과 연계되며 사회공헌 측면의 긍정적 노출이 이어졌습니다.</p>
+            <details data-filepath="crawler/사회공헌플랫폼_배분사업/2026-07-13_“SK와 함께하는 꿈 탐색_ 지역아동센터 아동 진로 개발 프로그램”_1932.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://csrhub.chest.or.kr/projects/104344" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+        </div>
+
+        <div class="org-block">
+          <h3>🔋 배터리·순환경제·지속가능성 <span class="badge">기후부 / ESG</span></h3>
+
+          <div class="news-card">
+            <h3>폐배터리 속 리튬, 미생물로 90% 이상 회수한다</h3>
+            <p>폐배터리 리튬 고회수 기술이 공개되며 배터리 순환경제와 원료 회수 기술 경쟁이 한층 가속화되고 있습니다.</p>
+            <details data-filepath="crawler/기후에너지부_보도자료/2026-07-13_폐배터리 속 리튬, 미생물로 90% 이상 회수한다_bad9.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardId=1876910&boardMasterId=939&boardCategoryId=&decorator=" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>정책브리핑 재전재: 폐배터리 속 리튬, 미생물로 90% 이상 회수</h3>
+            <p>동일 기술이 정책브리핑을 통해 재확산되며 배터리 재활용 이슈의 정책 주목도가 높아지고 있습니다.</p>
+            <details data-filepath="crawler/정책브리핑 보도자료/2026-07-13_폐배터리 속 리튬, 미생물로 90% 이상 회수한다_fbcc.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156770574&pageIndex=2&repCodeType=&repCode=&startDate=2025-07-13&endDate=2026-07-13&srchWord=&period=" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>“지속가능성 공시”, 2028년부터 대형 코스피 상장사 우선 적용</h3>
+            <p>지속가능성 공시 의무가 대형 상장사부터 단계 적용되며 SK이노베이션급 기업의 공시 준비 부담이 현실화되고 있습니다.</p>
+            <details data-filepath="crawler/기후에너지부_보도자료/2026-07-08_“지속가능성 공시”, ‘28년(FY27) 연결자산총액 10조원 이상 코스피 상장사부터 시작합니다._d316.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://mcee.go.kr/home/web/board/read.do?pagerOffset=10&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardId=1876300&boardMasterId=939&boardCategoryId=&decorator=" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>자연자본공시 대응 전략, 국내외 전문가들에게 듣는다</h3>
+            <p>자연자본 공시 논의가 본격화되며 사업장 주변 생태계 영향과 공급망 자연리스크 관리가 중요해지고 있습니다.</p>
+            <details data-filepath="crawler/기후에너지부_보도자료/2026-07-07_자연자본공시 대응 전략, 국내외 전문가들에게 듣는다_f7ce.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://mcee.go.kr/home/web/board/read.do?pagerOffset=10&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardId=1876050&boardMasterId=939&boardCategoryId=&decorator=" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+
+          <div class="news-card">
+            <h3>코스피 30대 기업, 40년간 자연 손실 서울 면적 5.4배</h3>
+            <p>대기업 사업장의 생태 민감지역 영향 분석이 공개되며 환경 공시와 자연자본 관리 요구가 더 강해질 전망입니다.</p>
+            <details data-filepath="crawler/더나은미래/2026-07-13_코스피 30대 기업, 40년간 자연 손실 서울 면적 5.4배…포스코홀딩스-삼성전자-현대차順_8747.md">
+              <summary>▼ 본문 전체 보기 ▼</summary>
+              <a href="https://futurechosun.com/archives/154296" target="_blank">🔗 원본 기사 사이트로 이동</a>
+            </details>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-note">
+        본 브리프는 최근 7일 데이터 중 SK이노베이션, SK, 최태원, SK아이이테크놀로지, 석유, 정유, 화학, 전력, ESS, 배터리, 전기차, 수소, 재생에너지, 태양광, 풍력, SAF, 한국전력, 가스공사 등 핵심 키워드 연관 이슈를 우선 반영해 구성했습니다.
+      </div>
+    </section>
+  </div>
+</div>

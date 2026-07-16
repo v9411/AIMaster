@@ -1,0 +1,162 @@
+<div class="briefing-wrapper">
+  <style>
+    @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+    
+    .briefing-wrapper {
+      font-family: 'Pretendard', -apple-system, sans-serif;
+      background: linear-gradient(135deg, #f0f4f8 0%, #e2e8f0 100%);
+      padding: 40px;
+      border-radius: 24px;
+      color: #1e293b;
+      box-sizing: border-box;
+    }
+
+    .briefing-header {
+      text-align: center;
+      margin-bottom: 40px;
+      padding-bottom: 20px;
+      border-bottom: 2px solid rgba(79, 70, 229, 0.2);
+    }
+
+    .briefing-header h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: #0f172a;
+      margin: 0 0 10px 0;
+      letter-spacing: -0.5px;
+    }
+
+    .briefing-header p {
+      font-size: 1.1rem;
+      color: #64748b;
+      margin: 0;
+      font-weight: 500;
+    }
+
+    .section-title {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #334155;
+      margin: 40px 0 20px 0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+    }
+
+    /* 글래스모피즘 뉴스 카드 */
+    .news-card {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* 호버(마우스 오버) 애니메이션 */
+    .news-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      border-color: rgba(79, 70, 229, 0.3);
+      background: rgba(255, 255, 255, 0.9);
+    }
+
+    .org-badge {
+      align-self: flex-start;
+      background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%);
+      color: white;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .domestic-badge {
+      background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+    }
+
+    .news-date {
+      font-size: 0.85rem;
+      color: #94a3b8;
+      margin-bottom: 8px;
+      font-weight: 500;
+    }
+
+    .news-headline {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin: 0 0 12px 0;
+      line-height: 1.4;
+    }
+
+    .news-summary {
+      font-size: 0.95rem;
+      color: #475569;
+      line-height: 1.6;
+      margin: 0;
+    }
+  </style>
+
+  <div class="briefing-header">
+    <h1>Comm Strategy Daily Briefing</h1>
+    <p>2026년 7월 13일 기준 핵심 동향 보고서</p>
+  </div>
+
+  <h2 class="section-title">🌐 해외 주요 동향 (Global)</h2>
+  <div class="news-grid">
+    <!-- 해외 뉴스 카드 1 -->
+    <div class="news-card">
+      <span class="org-badge">🇺🇸 미국 백악관</span>
+      <div class="news-date">2026. 07. 12</div>
+      <h3 class="news-headline">전기차(EV) 보조금 축소 검토안 의회 제출</h3>
+      <p class="news-summary">
+        백악관은 재정 적자 축소를 위해 내년부터 북미산 전기차에 대한 세액 공제를 단계적으로 15% 축소하는 방안을 의회에 제출했습니다. 배터리 셀 제조사에 대한 추가 세제 혜택은 유지됩니다.
+      </p>
+    </div>
+
+    <!-- 해외 뉴스 카드 2 -->
+    <div class="news-card">
+      <span class="org-badge">🇨🇳 중국 상무부</span>
+      <div class="news-date">2026. 07. 11</div>
+      <h3 class="news-headline">희토류 및 배터리 핵심 광물 수출 통제 강화</h3>
+      <p class="news-summary">
+        중국 상무부는 국가 안보를 이유로 8월부터 흑연 및 리튬 화합물에 대한 수출 허가제를 전면 도입한다고 발표했습니다. 배터리 원자재 글로벌 공급망에 일시적인 가격 변동성이 예상됩니다.
+      </p>
+    </div>
+  </div>
+
+  <h2 class="section-title">🇰🇷 국내 주요 동향 (Domestic)</h2>
+  <div class="news-grid">
+    <!-- 국내 뉴스 카드 1 -->
+    <div class="news-card">
+      <span class="org-badge domestic-badge">환경부</span>
+      <div class="news-date">2026. 07. 13</div>
+      <h3 class="news-headline">제4차 탄소 배출권 거래제 기본계획 확정</h3>
+      <p class="news-summary">
+        환경부는 산업계의 탄소 감축 부담을 완화하기 위해 유상할당 비율을 현행 유지하되, 친환경 설비 투자 기업에게 인센티브를 부여하는 기본계획을 최종 확정했습니다.
+      </p>
+    </div>
+
+    <!-- 국내 뉴스 카드 2 -->
+    <div class="news-card">
+      <span class="org-badge domestic-badge">국회 산업통상자원위원회</span>
+      <div class="news-date">2026. 07. 12</div>
+      <h3 class="news-headline">첨단산업 특별법 개정안 소위 통과</h3>
+      <p class="news-summary">
+        반도체 및 2차전지 기업의 국내 설비 투자 시 법인세 감면 폭을 최대 30%까지 확대하는 특별법 개정안이 소위를 통과하여 본회의 상정을 앞두고 있습니다.
+      </p>
+    </div>
+  </div>
+</div>

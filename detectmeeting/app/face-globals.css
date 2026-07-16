@@ -1,0 +1,673 @@
+.face-app-shell {
+  --bg: #f6f5f2;
+  --panel: #ffffff;
+  --panel-alt: #f1efe8;
+  --line: #dfdbd1;
+  --text: #1f1f1a;
+  --muted: #686457;
+  --accent: #1f6f5f;
+  --accent-soft: #e0f0eb;
+  --danger: #a53b38;
+  --danger-soft: #f8e4e1;
+  --shadow: 0 10px 30px rgba(35, 34, 28, 0.08);
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, #fbfaf7 0%, var(--bg) 45%, #ece7dc 100%);
+  color: var(--text);
+  font-family: "Segoe UI", "Noto Sans KR", sans-serif;
+}
+
+.face-app-shell,
+.face-app-shell * {
+  box-sizing: border-box;
+}
+
+.face-app-shell a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.face-app-shell button,
+.face-app-shell input,
+.face-app-shell select,
+.face-app-shell textarea {
+  font: inherit;
+}
+
+.face-app-shell .app-shell {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+.face-app-shell .sidebar {
+  border-right: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.68);
+  backdrop-filter: blur(14px);
+  padding: 28px 20px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+.face-app-shell .sidebar__brand {
+  margin-bottom: 28px;
+}
+
+.face-app-shell .sidebar__eyebrow {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 6px;
+}
+
+.face-app-shell .sidebar__title {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.face-app-shell .sidebar__desc {
+  margin: 10px 0 0;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.face-app-shell .nav-list {
+  display: grid;
+  gap: 10px;
+}
+
+.face-app-shell .nav-item {
+  display: block;
+  border: 1px solid transparent;
+  border-radius: 16px;
+  padding: 14px 16px;
+  transition: 160ms ease;
+}
+
+.face-app-shell .nav-item:hover,
+.face-app-shell .nav-item--active {
+  background: var(--panel);
+  border-color: var(--line);
+  box-shadow: var(--shadow);
+}
+
+.face-app-shell .nav-item__title {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.face-app-shell .nav-item__desc {
+  display: block;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.face-app-shell .page-wrap {
+  padding: 32px;
+}
+
+.face-app-shell .page-header {
+  margin-bottom: 24px;
+}
+
+.face-app-shell .page-header h1 {
+  margin: 0 0 8px;
+  font-size: 34px;
+}
+
+.face-app-shell .page-header p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.face-app-shell .dashboard-grid,
+.face-app-shell .card-grid,
+.face-app-shell .result-grid {
+  display: grid;
+  gap: 20px;
+}
+
+.face-app-shell .dashboard-grid {
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.face-app-shell .card-grid {
+  grid-template-columns: 1.4fr 1fr;
+  align-items: start;
+}
+
+.face-app-shell .panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+  padding: 24px;
+}
+
+.face-app-shell .panel h2,
+.face-app-shell .panel h3 {
+  margin-top: 0;
+}
+
+.face-app-shell .panel--subtle {
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.face-app-shell .stack {
+  display: grid;
+  gap: 16px;
+}
+
+.face-app-shell .field {
+  display: grid;
+  gap: 8px;
+}
+
+.face-app-shell .field label {
+  font-weight: 600;
+}
+
+.face-app-shell .input,
+.face-app-shell .file-input,
+.face-app-shell .button,
+.face-app-shell .select,
+.face-app-shell .textarea {
+  border-radius: 14px;
+  border: 1px solid var(--line);
+}
+
+.face-app-shell .input,
+.face-app-shell .file-input,
+.face-app-shell .select {
+  width: 100%;
+  padding: 12px 14px;
+  background: #fff;
+}
+
+.face-app-shell .input::placeholder,
+.face-app-shell .textarea::placeholder {
+  color: rgba(115, 131, 156, 0.82);
+  font-size: 0.875rem;
+}
+
+.face-app-shell .textarea {
+  width: 100%;
+  min-height: 120px;
+  padding: 12px 14px;
+  background: #fff;
+  resize: vertical;
+}
+
+.face-app-shell .button {
+  background: var(--text);
+  color: #fff;
+  padding: 12px 18px;
+  cursor: pointer;
+}
+
+.face-app-shell .button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.face-app-shell .button--ghost {
+  background: transparent;
+  color: var(--text);
+}
+
+.face-app-shell .helper-text {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.face-app-shell .status {
+  border-radius: 18px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  background: var(--panel-alt);
+}
+
+.face-app-shell .status--success {
+  background: var(--accent-soft);
+  border-color: #b8d7cc;
+}
+
+.face-app-shell .status--error {
+  background: var(--danger-soft);
+  border-color: #e8b7b3;
+}
+
+.face-app-shell .preview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  gap: 12px;
+}
+
+.face-app-shell .preview-card {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  overflow: hidden;
+  background: var(--panel);
+}
+
+.face-app-shell .preview-card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+}
+
+.face-app-shell .preview-card__meta {
+  padding: 10px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.face-app-shell .preview-card__meta--inline {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0;
+}
+
+.face-app-shell .preview-card__body {
+  display: grid;
+  gap: 12px;
+  padding: 12px;
+}
+
+.face-app-shell .preview-card__title {
+  display: block;
+  color: var(--text);
+  margin-bottom: 4px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.face-app-shell .preview-grid--register {
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+}
+
+.face-app-shell .preview-card--register img {
+  aspect-ratio: 1.2 / 1;
+}
+
+.face-app-shell .dropzone {
+  border: 1.5px dashed #c8c2b4;
+  border-radius: 24px;
+  padding: 28px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(241, 239, 232, 0.7));
+  cursor: pointer;
+  transition: border-color 160ms ease, transform 160ms ease;
+}
+
+.face-app-shell .dropzone:hover {
+  border-color: #a8a08d;
+  transform: translateY(-1px);
+}
+
+.face-app-shell .dropzone--disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.face-app-shell .dropzone__content {
+  display: grid;
+  gap: 10px;
+  text-align: center;
+  max-width: 460px;
+  margin: 0 auto;
+}
+
+.face-app-shell .register-form__header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: end;
+}
+
+.face-app-shell .metric-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.face-app-shell .metric-tile {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: #fff;
+  padding: 16px;
+}
+
+.face-app-shell .metric-tile__label {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.face-app-shell .metric-tile__value {
+  font-size: 22px;
+}
+
+.face-app-shell .file-status {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: start;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: #fff;
+  padding: 16px;
+}
+
+.face-app-shell .file-status__badge {
+  border-radius: 999px;
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  border: 1px solid var(--line);
+  white-space: nowrap;
+}
+
+.face-app-shell .file-status__badge--success {
+  background: var(--accent-soft);
+  border-color: #b8d7cc;
+}
+
+.face-app-shell .file-status__badge--error {
+  background: var(--danger-soft);
+  border-color: #e8b7b3;
+}
+
+.face-app-shell .recognition-file-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 12px 14px;
+  color: var(--muted);
+  background: var(--panel-alt);
+  font-size: 14px;
+}
+
+.face-app-shell .face-box-viewer {
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--panel);
+}
+
+.face-app-shell .face-box-viewer__stage {
+  position: relative;
+  width: 100%;
+}
+
+.face-app-shell .face-box-viewer__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 560px;
+  object-fit: contain;
+  background: #f3f0e8;
+}
+
+.face-app-shell .face-box-viewer__overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.face-app-shell .face-box {
+  position: absolute;
+  border: 2px solid var(--accent);
+  border-radius: 16px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.55);
+  background: rgba(224, 240, 235, 0.12);
+}
+
+.face-app-shell .face-box--match {
+  border-color: var(--accent);
+}
+
+.face-app-shell .face-box--uncertain {
+  border-color: #c48a2c;
+}
+
+.face-app-shell .face-box--unknown {
+  border-color: var(--danger);
+}
+
+.face-app-shell .face-box__label {
+  position: absolute;
+  top: -1px;
+  left: -1px;
+  transform: translateY(-100%);
+  border-radius: 12px 12px 12px 4px;
+  padding: 6px 10px;
+  background: rgba(31, 31, 26, 0.88);
+  color: #fff;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.face-app-shell .result-grid {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.face-app-shell .result-card {
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 18px;
+  background: #fff;
+}
+
+.face-app-shell .result-card dl {
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.face-app-shell .result-card dt {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.face-app-shell .result-card dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.face-app-shell .recognition-result-card {
+  display: grid;
+  gap: 16px;
+}
+
+.face-app-shell .recognition-result-card__header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.face-app-shell .recognition-result-card__grid {
+  margin: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.face-app-shell .decision-badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  border: 1px solid var(--line);
+}
+
+.face-app-shell .decision-badge--match {
+  background: var(--accent-soft);
+  border-color: #b8d7cc;
+  color: var(--accent);
+}
+
+.face-app-shell .decision-badge--uncertain {
+  background: #f7ecd4;
+  border-color: #e6c98f;
+  color: #8c621d;
+}
+
+.face-app-shell .decision-badge--unknown {
+  background: var(--danger-soft);
+  border-color: #e8b7b3;
+  color: var(--danger);
+}
+
+.face-app-shell .monitor-metric-text {
+  display: block;
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+.face-app-shell .monitor-toolbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+}
+
+.face-app-shell .monitor-log-card {
+  display: grid;
+  gap: 16px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: #fff;
+  padding: 20px;
+  box-shadow: var(--shadow);
+}
+
+.face-app-shell .monitor-log-card__header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: start;
+}
+
+.face-app-shell .monitor-log-card__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.face-app-shell .monitor-capture-preview {
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  overflow: hidden;
+  background: #f3f0e8;
+}
+
+.face-app-shell .monitor-capture-preview__image {
+  display: block;
+  width: 100%;
+  max-height: 420px;
+  object-fit: contain;
+  background: #f3f0e8;
+}
+
+.face-app-shell .person-directory-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.face-app-shell .person-directory-card {
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.face-app-shell .person-directory-card__media {
+  aspect-ratio: 1 / 1;
+  background: #f3f0e8;
+}
+
+.face-app-shell .person-directory-card__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.face-app-shell .person-directory-card__empty {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.face-app-shell .person-directory-card__body {
+  display: grid;
+  gap: 6px;
+  padding: 16px;
+}
+
+.face-app-shell .person-directory-card__name {
+  font-size: 18px;
+}
+
+@media (max-width: 960px) {
+  .face-app-shell .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .face-app-shell .sidebar {
+    position: static;
+    height: auto;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .face-app-shell .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .face-app-shell .page-wrap {
+    padding: 20px;
+  }
+
+  .face-app-shell .metric-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .face-app-shell .file-status {
+    flex-direction: column;
+  }
+
+  .face-app-shell .recognition-file-meta,
+  .face-app-shell .preview-card__meta--inline,
+  .face-app-shell .recognition-result-card__header,
+  .face-app-shell .monitor-toolbar,
+  .face-app-shell .monitor-log-card__header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .face-app-shell .monitor-log-card__grid {
+    grid-template-columns: 1fr;
+  }
+}

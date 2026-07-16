@@ -16,6 +16,7 @@ env/
 .venv/
 wiki_builder_env/
 agent_core_env/
+agent_env/
 
 # IDEs and OS
 .vscode/
